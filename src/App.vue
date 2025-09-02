@@ -6,7 +6,7 @@
         <div class="flex items-center justify-between">
           <!-- Enhanced logo with gradient text -->
           <div class="font-bold text-xl bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">
-            Kan Channak
+            Channak Kan
           </div>
           <div class="hidden md:flex space-x-8">
             <a href="#about" class="text-slate-600 hover:text-blue-600 transition-all duration-300 font-medium">About</a>
@@ -25,7 +25,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div class="space-y-8">
             <div>
-              <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-4">Kan Channak</h1>
+              <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 mb-4">Channak Kan</h1>
               <p class="text-xl text-gray-600 mb-8">Frontend Developer & Quality Assurance Tester</p>
             </div>
 
